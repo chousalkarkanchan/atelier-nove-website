@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects — Atelier Nove</title>
+<meta name="description" content="Atelier Nove is an interior design studio for homes, workplaces and hospitality spaces. See our services and projects, or request a quote.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F4F1EC}
+a{color:inherit}a:hover{color:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative;min-height:44px;padding:0 20px;border:1px solid rgba(29,29,27,.25);border-radius:999px;background:transparent;color:#1D1D1B;font:500 15px/1 'Inter',sans-serif;cursor:pointer;overflow:hidden;isolation:isolate;transition:color .45s,border-color .45s}
+.chip::before{content:"";position:absolute;inset:0;z-index:-1;background:#1D1D1B;border-radius:999px;transform:scale(.2);opacity:0;transition:transform .5s cubic-bezier(.2,.7,.1,1),opacity .3s}
+.chip:hover{border-color:#1D1D1B}
+.chip[aria-pressed=true]{color:#F4F1EC;border-color:#1D1D1B}
+.chip[aria-pressed=true]::before{transform:none;opacity:1}
+.chip sup{font-size:11px;margin-left:4px;opacity:.7}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(16px,2vw,28px);row-gap:clamp(40px,5vw,72px)}
+.it{grid-column:span 4;display:flex;flex-direction:column;gap:14px;text-align:left;padding:0;border:0;background:transparent;color:#1D1D1B;cursor:pointer;font:inherit;animation:fadeUp 1s cubic-bezier(.2,.7,.1,1) both}
+.it.w{grid-column:span 8}.it.h .ph{height:clamp(420px,50vw,720px)}
+.it .ph{position:relative;width:100%;height:clamp(300px,30vw,440px);overflow:hidden;animation:wipeUp 1.3s cubic-bezier(.76,0,.24,1) both;animation-delay:inherit}
+.it .ph img{position:absolute;inset:-5%;width:110%;height:110%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.1,1),filter .6s}
+.it:hover .ph img{filter:brightness(.88)}
+.it .meta{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.it .nm{font:500 clamp(20px,1.8vw,26px)/1.2 'Inter Tight',sans-serif;letter-spacing:-.03em;position:relative}
+.it .nm::after{content:"";position:absolute;left:0;bottom:-3px;height:1px;width:100%;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .6s cubic-bezier(.2,.7,.1,1)}
+.it:hover .nm::after{transform:scaleX(1);transform-origin:left}
+@media (max-width:900px){.it,.it.w{grid-column:span 12}}
+.lb{position:fixed;inset:0;z-index:85;background:rgba(20,19,17,.94);color:#F4F1EC;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:clamp(20px,3vw,48px);padding:clamp(16px,3vw,40px);animation:fade .45s ease both}
+@media (max-width:900px){.lb{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;overflow-y:auto}}
+.lb-img{position:relative;overflow:hidden;min-height:300px;animation:pop .8s cubic-bezier(.2,.7,.1,1) both}
+.lb-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:zoomOut 1.6s cubic-bezier(.2,.7,.1,1) both}
+.lb-side > *{animation:fadeUp .8s cubic-bezier(.2,.7,.1,1) both}
+.lb-side > *:nth-child(2){animation-delay:.08s}.lb-side > *:nth-child(3){animation-delay:.16s}.lb-side > *:nth-child(4){animation-delay:.24s}.lb-side > *:nth-child(5){animation-delay:.32s}
+.lb .icon-btn{border-color:rgba(244,241,236,.4)}
+.lb .icon-btn:hover{background:#F4F1EC;color:#1D1D1B}
+.spec{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid rgba(244,241,236,.14);font-size:15px}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/preact@10.24.3/dist/preact.min.umd.js" integrity="sha384-q/vGqsPpcrdAeMeJRN/OKK85b6y0v8LDbwYh2BnMuK9Cv1okJyxs57UhqhowBzz1" crossorigin="anonymous" defer></script>
+<script src="js/motion.js" defer></script>
+</head>
+<body>
+<div id="app"></div>
+<template id="tpl">
+<div data-site="projects" style="overflow-x: clip">
+
+<div class="curtain" aria-hidden="true">
+<div class="c-word"><span>P</span><span>r</span><span>o</span><span>j</span><span>e</span><span>c</span><span>t</span><span>s</span></div>
+<div class="c-page"><span>Atelier Nove</span></div>
+<div class="c-bar"></div>
+</div>
+<div class="cursor" aria-hidden="true"><span class="cursor-label">View</span></div>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="hdr">
+<div class="wrap hdr-in">
+<a class="logo" href="index.html" aria-label="Atelier Nove, home"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><rect x="1" y="1" width="24" height="24" stroke="currentColor" stroke-width="1.5"></rect><path d="M1 13h24M13 1v24" stroke="currentColor" stroke-width="1.5"></path></svg>Atelier Nove</a>
+<nav class="nav" aria-label="Primary">
+<a href="index.html"><span data-t="Home">Home</span></a>
+<a href="services.html"><span data-t="Services">Services</span></a>
+<a href="projects.html" aria-current="page"><span data-t="Projects">Projects</span></a>
+<a href="studio.html"><span data-t="Studio">Studio</span></a>
+</nav>
+<div style="display: flex; align-items: center; gap: 12px">
+<a class="btn" href="quote.html" data-magnetic="">Request a quote</a>
+<button class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="{{menuExpanded}}" onClick="{{toggleMenu}}"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M2 7h16M2 13h16" stroke="currentColor" stroke-width="1.5"></path></svg></button>
+</div>
+</div>
+</header>
+
+<sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}">
+<div class="mmenu" role="dialog" aria-modal="true" aria-label="Menu">
+<div style="display: flex; justify-content: space-between; align-items: center; height: 60px">
+<span class="logo">Atelier Nove</span>
+<button class="icon-btn" type="button" aria-label="Close menu" onClick="{{toggleMenu}}"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="1.5"></path></svg></button>
+</div>
+<nav aria-label="Mobile">
+<a href="index.html"><span>Home</span></a>
+<a href="services.html"><span>Services</span></a>
+<a href="projects.html" aria-current="page"><span>Projects</span></a>
+<a href="studio.html"><span>Studio</span></a>
+<a href="quote.html"><span>Request a quote</span></a>
+</nav>
+<p style="margin-top: auto; color: #A8A196; font-size: 15px">[Studio phone] · [Studio email]</p>
+</div>
+</sc-if>
+
+<main>
+<section style="padding: 168px 0 56px">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 40px">
+<nav aria-label="Breadcrumb" class="fade-in l1" style="font-size: 14px; color: #5F5A52; display: flex; gap: 10px"><a href="index.html" style="text-decoration: none">Home</a><span aria-hidden="true">/</span><span aria-current="page">Projects</span></nav>
+<div style="display: flex; justify-content: space-between; align-items: end; gap: 40px; flex-wrap: wrap">
+<h1 style="font-size: clamp(54px, 9.4vw, 150px); line-height: .9; letter-spacing: -.055em"><span class="ln"><span class="l1">Selected</span></span><span class="ln"><span class="l2">projects</span></span></h1>
+<p class="fade-in l3 muted" style="font-size: 18px; max-width: 400px">Homes, workplaces and hospitality spaces we have designed and delivered. Select a project for details.</p>
+</div>
+<div class="chips fade-in l4" role="group" aria-label="Filter projects">
+<sc-for list="{{filters}}" as="f" hint-placeholder-count="5">
+<button class="chip" type="button" aria-pressed="{{f.pressed}}" onClick="{{f.pick}}">{{f.name}}<sup>{{f.count}}</sup></button>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section style="padding-bottom: clamp(110px, 12vw, 170px)">
+<div class="wrap">
+<sc-for list="{{views}}" as="v" hint-placeholder-count="1">
+<sc-if value="{{v.active}}" hint-placeholder-val="{{ true }}">
+<div class="grid" aria-live="polite">
+<sc-for list="{{v.items}}" as="p" hint-placeholder-count="6">
+<button class="it {{p.size}}" type="button" onClick="{{p.open}}" data-cursor="Open" aria-label="Open project: {{p.name}}" style="animation-delay: {{p.d}}">
+<span class="ph" data-tilt=""><img data-tilt-inner="" src="{{p.img}}" alt="{{p.alt}}"></span>
+<span class="meta"><span class="nm">{{p.name}}</span><span class="muted" style="font-size: 14px">{{p.cat}} · {{p.place}}</span></span>
+</button>
+</sc-for>
+</div>
+</sc-if>
+</sc-for>
+</div>
+</section>
+
+<section class="dark" style="padding: clamp(100px, 11vw, 160px) 0; overflow: hidden">
+<div data-marquee="-1" class="marquee" aria-hidden="true" style="margin-bottom: 64px">
+<div class="marquee-track"><sc-for list="{{marquee}}" as="m" hint-placeholder-count="6"><span class="marquee-item" style="color: #F4F1EC">{{m}} <span style="color: #7B5E3F">/</span></span></sc-for></div>
+</div>
+<div class="wrap" style="display: flex; justify-content: space-between; align-items: center; gap: 32px; flex-wrap: wrap">
+<p class="muted" data-reveal="" style="font-size: 18px; max-width: 520px">Planning something similar? Tell us about the space and we will send a scoped estimate within [2 working days].</p>
+<a class="btn" href="quote.html" data-magnetic="" data-reveal="">Request a quote <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.5"></path></svg></a>
+</div>
+</section>
+</main>
+
+<sc-if value="{{lbOpen}}" hint-placeholder-val="{{ false }}">
+<div class="lb" role="dialog" aria-modal="true" aria-label="{{cur.name}}" onKeyDown="{{onKey}}">
+<div class="lb-img" key="{{cur.key}}"><img src="{{cur.img}}" alt="{{cur.alt}}"></div>
+<div class="lb-side" style="display: flex; flex-direction: column; gap: 22px; min-height: 0">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<span class="muted" style="font-size: 14px">{{cur.pos}}</span>
+<button class="icon-btn" type="button" aria-label="Close project" onClick="{{close}}" ref="{{setClose}}"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="1.5"></path></svg></button>
+</div>
+<h2 style="font-size: clamp(34px, 3.4vw, 52px); line-height: 1">{{cur.name}}</h2>
+<p class="muted" style="font-size: 16px; line-height: 1.7">{{cur.desc}}</p>
+<div>
+<div class="spec"><span class="muted">Type</span><span>{{cur.cat}}</span></div>
+<div class="spec"><span class="muted">Location</span><span>{{cur.place}}</span></div>
+<div class="spec"><span class="muted">Scope</span><span>{{cur.scope}}</span></div>
+<div class="spec"><span class="muted">Year</span><span>[Year]</span></div>
+</div>
+<div style="display: flex; gap: 10px; margin-top: auto; align-items: center; flex-wrap: wrap">
+<button class="icon-btn" type="button" aria-label="Previous project" onClick="{{prev}}"><svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M14 8H2M7 3L2 8l5 5" stroke="currentColor" stroke-width="1.5"></path></svg></button>
+<button class="icon-btn" type="button" aria-label="Next project" onClick="{{next}}"><svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.5"></path></svg></button>
+<a class="btn" href="quote.html" style="margin-left: auto; background: #F4F1EC; color: #1D1D1B; border-color: #F4F1EC">Similar project? Get a quote</a>
+</div>
+</div>
+</div>
+</sc-if>
+
+<footer class="dark foot" style="padding: 40px 0 28px; border-top: 1px solid rgba(244,241,236,.12)">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 56px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 40px; font-size: 15px">
+<div style="display: flex; flex-direction: column; gap: 10px"><span class="muted">Studio</span><span>[Street address]</span><span>[City, postcode]</span></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><span class="muted">Contact</span><a href="quote.html">[Studio phone]</a><a href="quote.html">[Studio email]</a></div>
+<nav aria-label="Footer" style="display: flex; flex-direction: column; gap: 10px"><span class="muted">Pages</span><a href="index.html">Home</a><a href="services.html">Services</a><a href="studio.html">Studio</a><a href="quote.html">Request a quote</a></nav>
+<div style="display: flex; flex-direction: column; gap: 10px"><span class="muted">Follow</span><a href="https://instagram.com">Instagram</a><a href="https://pinterest.com">Pinterest</a><a href="https://linkedin.com">LinkedIn</a></div>
+</div>
+<div class="wordmark" aria-label="Atelier Nove"><sc-for list="{{wordmark}}" as="c" hint-placeholder-count="12"><span class="ch" style="transition-delay: {{c.d}}">{{c.t}}</span></sc-for></div>
+<div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 13px; color: #A8A196"><span>© [Year] Atelier Nove</span><span>Interior design · [City]</span></div>
+</div>
+</footer>
+</div>
+</template>
+<noscript><p style="padding:24px;font-family:sans-serif">This site needs JavaScript turned on.</p></noscript>
+<script defer src="js/dc-lite.js"></script>
+<script defer src="js/pages/projects.js"></script>
+</body>
+</html>

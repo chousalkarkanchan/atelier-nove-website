@@ -31,7 +31,7 @@ Then open http://localhost:3000.
 
 ## Before going live
 
-- Replace every placeholder in square brackets, such as `[City]`, `[Studio phone]`, `[Studio email]`, `[Price]` and `[Client testimonial]`.
+- The studio details are sample content: the Pune address, phone number (+91 20 4860 2214), email (hello@ateliernove.in), team names, prices, timelines, project locations and years. Swap in the real ones before using the site for a real business.
 - The quote form only shows a confirmation on screen; it does not send the answers anywhere yet. Connect it to a form service or your own backend.
 - Budget options in the quote form are in Indian rupees; change them in `js/pages/quote.js` if needed.
 - The photos come from Unsplash and Pexels. Check each image's licence, or replace them with your own project photography.

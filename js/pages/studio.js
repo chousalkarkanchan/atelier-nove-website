@@ -17,10 +17,10 @@ class Component extends DCLogic {
       storyWords: 'We started the studio because we kept seeing good designs fall apart between the drawing and the building site. So we do both: we design the rooms and we stay until they are finished.'.split(' '),
       principles: principles,
       team: [
-        { i: 'FN', n: '[Founder name]', r: 'Founder, principal designer' },
-        { i: 'DN', n: '[Designer name]', r: 'Senior interior designer' },
-        { i: 'DN', n: '[Designer name]', r: 'Interior designer' },
-        { i: 'PM', n: '[Manager name]', r: 'Project manager' }
+        { i: 'MK', n: 'Meera Kulkarni', r: 'Founder, principal designer' },
+        { i: 'AD', n: 'Arjun Desai', r: 'Senior interior designer' },
+        { i: 'SS', n: 'Sana Sheikh', r: 'Interior designer' },
+        { i: 'RP', n: 'Rohan Patil', r: 'Project manager' }
       ],
       wordmark: 'Atelier Nove'.split('').map((t, i) => ({ t: t === ' ' ? ' ' : t, d: (i * 0.04).toFixed(2) + 's' }))
     };

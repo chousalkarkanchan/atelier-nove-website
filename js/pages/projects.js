@@ -22,7 +22,7 @@ class Component extends DCLogic {
       { name: 'Dressing Room', cat: 'Residential', img: 'assets/img/dressing-room.jpg', alt: 'Dressing room with open rails and leather chair', scope: 'Joinery', desc: 'Open steel rails and timber shelves turn a spare bedroom into a dressing room with a reading chair by the window.' },
       { name: 'Island Kitchen', cat: 'Hospitality', img: 'assets/img/cafe-corridor.jpg', alt: 'Kitchen and dining space with island and turquoise stools', scope: 'Café kitchen', desc: 'An open kitchen with a long island where guests sit and watch the cooking, finished in white and turquoise.' },
       { name: 'Studio Office', cat: 'Commercial', img: 'assets/img/home-office.jpg', alt: 'Home office with plants, bookshelves and a timber desk', scope: 'Office', desc: 'A small creative studio with plants, open shelving and a round meeting table by the window.' }
-    ].map((p, i) => ({ ...p, place: '[City]', idx: i }));
+    ].map((p, i) => ({ ...p, place: ['Baner, Pune', 'Aundh, Pune', 'Kharadi, Pune', 'Bandra, Mumbai', 'Koregaon Park, Pune', 'Camp, Pune', 'Assagao, Goa', 'Panjim, Goa', 'Fort, Mumbai', 'Kalyani Nagar, Pune', 'Kothrud, Pune', 'Viman Nagar, Pune'][i], year: ['2025', '2024', '2023', '2025', '2022', '2021', '2024', '2023', '2020', '2026', '2025', '2022'][i], idx: i }));
     const cats = ['All', 'Residential', 'Commercial', 'Hospitality', 'Restoration'];
     const sizes = ['w h', '', '', 'w', '', 'h', 'w', '', '', 'w', '', ''];
     const listFor = (c) => all.filter((p) => c === 'All' || p.cat === c);

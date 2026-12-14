@@ -22,7 +22,7 @@ a{color:inherit}a:hover{color:inherit}
 @media (max-width:860px){.scard{grid-template-columns:minmax(0,1fr);position:relative;top:auto!important}.scard .sc-img{height:260px}}
 .member{display:flex;flex-direction:column;gap:14px}
 .mono{position:relative;aspect-ratio:4/5;background:#EAE5DD;display:flex;align-items:center;justify-content:center;overflow:hidden;font:500 clamp(48px,5vw,72px)/1 'Inter Tight',sans-serif;letter-spacing:-.04em;color:#5F5A52;transition:background .6s,color .6s}
-.mono::after{content:"Photo";position:absolute;bottom:14px;left:14px;font:400 12px/1 'Inter',sans-serif;letter-spacing:0;color:#5F5A52}
+.mono::after{content:none;position:absolute;bottom:14px;left:14px;font:400 12px/1 'Inter',sans-serif;letter-spacing:0;color:#5F5A52}
 .member:hover .mono{background:#1D1D1B;color:#F4F1EC}
 .member:hover .mono::after{color:#A8A196}
 </style>
@@ -71,7 +71,7 @@ a{color:inherit}a:hover{color:inherit}
 <a href="studio.html" aria-current="page"><span>Studio</span></a>
 <a href="quote.html"><span>Request a quote</span></a>
 </nav>
-<p style="margin-top: auto; color: #A8A196; font-size: 15px">[Studio phone] · [Studio email]</p>
+<p style="margin-top: auto; color: #A8A196; font-size: 15px">+91 20 4860 2214 · hello@ateliernove.in</p>
 </div>
 </sc-if>
 
@@ -88,7 +88,7 @@ a{color:inherit}a:hover{color:inherit}
 <section data-scale="" style="position: relative">
 <div data-scale-media="" style="position: relative; height: clamp(440px, 58vw, 820px); overflow: hidden; clip-path: inset(14% 22% 14% 22% round 18px)">
 <img class="cover" src="assets/img/consultation.jpg" alt="Designers reviewing drawings together at a laptop around a table" style="position: absolute; inset: 0; transform: scale(1.35)">
-<div data-scale-fade="" style="position: absolute; left: clamp(20px, 4vw, 48px); bottom: clamp(20px, 4vw, 48px); opacity: 0; padding: 12px 18px; background: #F4F1EC; font-size: 14px">The studio, [City]</div>
+<div data-scale-fade="" style="position: absolute; left: clamp(20px, 4vw, 48px); bottom: clamp(20px, 4vw, 48px); opacity: 0; padding: 12px 18px; background: #F4F1EC; font-size: 14px">The studio, Koregaon Park</div>
 </div>
 </section>
 
@@ -98,8 +98,8 @@ a{color:inherit}a:hover{color:inherit}
 <div style="display: flex; flex-direction: column; gap: 32px; grid-column: 1 / -1; max-width: 1040px; justify-self: end">
 <p data-scrub="" class="display" style="font-size: clamp(28px, 3.6vw, 54px); line-height: 1.12; letter-spacing: -.035em"><sc-for list="{{storyWords}}" as="w" hint-placeholder-count="40"><span class="w">{{w}} </span></sc-for></p>
 <div data-stagger="" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 32px; font-size: 17px">
-<p class="muted">[Founder name] started Atelier Nove in [Year] after [X] years working in architecture and interiors. [Add a sentence about how the studio began.]</p>
-<p class="muted">Today the studio is a team of [X] designers, a project manager and a group of trusted craftspeople we have worked with for years.</p>
+<p class="muted">Meera Kulkarni started Atelier Nove in 2014 after twelve years with architecture practices in Mumbai and London. The first job was a single two-bedroom flat in Koregaon Park, and the studio grew from referrals.</p>
+<p class="muted">Today the studio is a team of eight designers, a project manager and a group of trusted craftspeople we have worked with for years.</p>
 </div>
 </div>
 </div>
@@ -145,7 +145,7 @@ a{color:inherit}a:hover{color:inherit}
 <p class="label" data-reveal="">Team</p>
 <h2 data-lines="" style="font-size: clamp(42px, 6vw, 92px); line-height: .95; letter-spacing: -.05em"><span class="ln"><span>The people</span></span><span class="ln"><span>you'll work with</span></span></h2>
 </div>
-<p class="muted" data-reveal="" style="max-width: 360px">Replace these with real portraits and names.</p>
+<p class="muted" data-reveal="" style="max-width: 360px">Every project is led by one of these four, with the wider studio behind them.</p>
 </div>
 <div data-stagger="" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 24px">
 <sc-for list="{{team}}" as="m" hint-placeholder-count="4">
@@ -162,7 +162,7 @@ a{color:inherit}a:hover{color:inherit}
 <div class="wrap" style="display: flex; justify-content: space-between; align-items: center; gap: 40px; flex-wrap: wrap">
 <div style="display: flex; flex-direction: column; gap: 24px">
 <h2 data-lines="" style="font-size: clamp(46px, 7.4vw, 118px); line-height: .9; letter-spacing: -.055em"><span class="ln"><span>Come and see</span></span><span class="ln"><span>the studio</span></span></h2>
-<p class="muted" data-reveal="" style="font-size: 18px">[Street address], [City] · By appointment, [Mon–Sat]</p>
+<p class="muted" data-reveal="" style="font-size: 18px">Lane 6, Koregaon Park, Pune · By appointment, Monday to Saturday</p>
 </div>
 <div data-reveal="" style="display: flex; gap: 12px; flex-wrap: wrap">
 <a class="btn" href="quote.html" data-magnetic="">Book a visit</a>
@@ -175,13 +175,13 @@ a{color:inherit}a:hover{color:inherit}
 <footer class="dark foot" style="padding: 40px 0 28px; border-top: 1px solid rgba(244,241,236,.12)">
 <div class="wrap" style="display: flex; flex-direction: column; gap: 56px">
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 40px; font-size: 15px">
-<div style="display: flex; flex-direction: column; gap: 10px"><span class="muted">Studio</span><span>[Street address]</span><span>[City, postcode]</span></div>
-<div style="display: flex; flex-direction: column; gap: 10px"><span class="muted">Contact</span><a href="quote.html">[Studio phone]</a><a href="quote.html">[Studio email]</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><span class="muted">Studio</span><span>Lane 6, Koregaon Park</span><span>Pune 411001</span></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><span class="muted">Contact</span><a href="tel:+912048602214">+91 20 4860 2214</a><a href="mailto:hello@ateliernove.in">hello@ateliernove.in</a></div>
 <nav aria-label="Footer" style="display: flex; flex-direction: column; gap: 10px"><span class="muted">Pages</span><a href="index.html">Home</a><a href="services.html">Services</a><a href="projects.html">Projects</a><a href="quote.html">Request a quote</a></nav>
 <div style="display: flex; flex-direction: column; gap: 10px"><span class="muted">Follow</span><a href="https://instagram.com">Instagram</a><a href="https://pinterest.com">Pinterest</a><a href="https://linkedin.com">LinkedIn</a></div>
 </div>
 <div class="wordmark" aria-label="Atelier Nove"><sc-for list="{{wordmark}}" as="c" hint-placeholder-count="12"><span class="ch" style="transition-delay: {{c.d}}">{{c.t}}</span></sc-for></div>
-<div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 13px; color: #A8A196"><span>© [Year] Atelier Nove</span><span>Interior design · [City]</span></div>
+<div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 13px; color: #A8A196"><span>© 2026 Atelier Nove</span><span>Interior design · Pune</span></div>
 </div>
 </footer>
 </div>

@@ -90,7 +90,7 @@ a{color:inherit}a:hover{color:inherit}
 <a href="studio.html"><span>Studio</span></a>
 <a href="quote.html"><span>Request a quote</span></a>
 </nav>
-<p style="margin-top: auto; color: #A8A196; font-size: 15px">[Studio phone] · [Studio email]</p>
+<p style="margin-top: auto; color: #A8A196; font-size: 15px">+91 20 4860 2214 · hello@ateliernove.in</p>
 </div>
 </sc-if>
 
@@ -137,8 +137,8 @@ a{color:inherit}a:hover{color:inherit}
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 40px; font-size: 15px">
 <div style="display: flex; flex-direction: column; gap: 4px"><span class="muted">Good for</span><span style="font-weight: 500">{{s.ideal}}</span></div>
-<div style="display: flex; flex-direction: column; gap: 4px"><span class="muted">Typical timeline</span><span style="font-weight: 500">[X–Y weeks]</span></div>
-<div style="display: flex; flex-direction: column; gap: 4px"><span class="muted">Starting from</span><span style="font-weight: 500">[Your price]</span></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><span class="muted">Typical timeline</span><span style="font-weight: 500">{{s.time}}</span></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><span class="muted">Starting from</span><span style="font-weight: 500">{{s.from}}</span></div>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <a class="btn" href="quote.html" data-magnetic="">Get a quote for this <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.5"></path></svg></a>
@@ -173,7 +173,7 @@ a{color:inherit}a:hover{color:inherit}
 <span class="muted" style="font-size: 14px">{{m.kicker}}</span>
 <h3 style="font-size: 34px; line-height: 1.05">{{m.name}}</h3>
 <p class="muted" style="font-size: 16px">{{m.desc}}</p>
-<div style="display: flex; align-items: baseline; gap: 8px; padding: 18px 0; border-top: 1px solid currentColor; border-bottom: 1px solid currentColor; border-color: rgba(128,120,110,.35)"><span class="display" style="font-size: 30px">[Price]</span><span class="muted" style="font-size: 14px">{{m.unit}}</span></div>
+<div style="display: flex; align-items: baseline; gap: 8px; padding: 18px 0; border-top: 1px solid currentColor; border-bottom: 1px solid currentColor; border-color: rgba(128,120,110,.35)"><span class="display" style="font-size: 30px">{{m.price}}</span><span class="muted" style="font-size: 14px">{{m.unit}}</span></div>
 <div style="display: flex; flex-direction: column; gap: 10px; flex-grow: 1; font-size: 15px">
 <sc-for list="{{m.points}}" as="pt" hint-placeholder-count="4"><span>— {{pt}}</span></sc-for>
 </div>
@@ -190,7 +190,7 @@ a{color:inherit}a:hover{color:inherit}
 <div style="display: flex; flex-direction: column; gap: 20px">
 <p class="label" data-reveal="">Questions</p>
 <h2 data-lines="" style="font-size: clamp(40px, 5.4vw, 84px); line-height: .95; letter-spacing: -.05em"><span class="ln"><span>Common</span></span><span class="ln"><span>questions</span></span></h2>
-<p class="muted" data-reveal="">Something else? Call [Studio phone] or <a class="link" href="quote.html">send us a note</a>.</p>
+<p class="muted" data-reveal="">Something else? Call +91 20 4860 2214 or <a class="link" href="quote.html">send us a note</a>.</p>
 </div>
 <div style="border-bottom: 1px solid rgba(29,29,27,.14)" data-stagger="">
 <sc-for list="{{faqs}}" as="f" hint-placeholder-count="6">
@@ -215,13 +215,13 @@ a{color:inherit}a:hover{color:inherit}
 <footer class="dark foot" style="padding: 40px 0 28px; border-top: 1px solid rgba(244,241,236,.12)">
 <div class="wrap" style="display: flex; flex-direction: column; gap: 56px">
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 40px; font-size: 15px">
-<div style="display: flex; flex-direction: column; gap: 10px"><span class="muted">Studio</span><span>[Street address]</span><span>[City, postcode]</span></div>
-<div style="display: flex; flex-direction: column; gap: 10px"><span class="muted">Contact</span><a href="quote.html">[Studio phone]</a><a href="quote.html">[Studio email]</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><span class="muted">Studio</span><span>Lane 6, Koregaon Park</span><span>Pune 411001</span></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><span class="muted">Contact</span><a href="tel:+912048602214">+91 20 4860 2214</a><a href="mailto:hello@ateliernove.in">hello@ateliernove.in</a></div>
 <nav aria-label="Footer" style="display: flex; flex-direction: column; gap: 10px"><span class="muted">Pages</span><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="studio.html">Studio</a><a href="quote.html">Request a quote</a></nav>
 <div style="display: flex; flex-direction: column; gap: 10px"><span class="muted">Follow</span><a href="https://instagram.com">Instagram</a><a href="https://pinterest.com">Pinterest</a><a href="https://linkedin.com">LinkedIn</a></div>
 </div>
 <div class="wordmark" aria-label="Atelier Nove"><sc-for list="{{wordmark}}" as="c" hint-placeholder-count="12"><span class="ch" style="transition-delay: {{c.d}}">{{c.t}}</span></sc-for></div>
-<div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 13px; color: #A8A196"><span>© [Year] Atelier Nove</span><span>Interior design · [City]</span></div>
+<div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 13px; color: #A8A196"><span>© 2026 Atelier Nove</span><span>Interior design · Pune</span></div>
 </div>
 </footer>
 </div>
